@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" role="img" aria-label="Apply patch diff preview">
+  <path d="M11.5 7.5h8.6l5.4 5.4V27a1.6 1.6 0 0 1-1.6 1.6H11.5A1.6 1.6 0 0 1 9.9 27V9.1a1.6 1.6 0 0 1 1.6-1.6Z" fill="none" stroke="#4a63d8" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M20.1 7.8V13h5.2" fill="none" stroke="#4a63d8" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M13.7 17.2h3.4M15.4 15.5v3.4M20.4 17.2h3.4M13.7 22.2h3.4M20.4 22.2h3.4" fill="none" stroke="#1f9d74" stroke-width="1.7" stroke-linecap="round"/>
+</svg>

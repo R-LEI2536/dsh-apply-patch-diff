@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Apply patch diff preview",
+    "description": "Makes the edit row of apply_patch expandable in the conversation and shows the diff the patch is about to apply, including while awaiting approval."
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Apply patch 差异预览",
+    "description": "让对话中 apply_patch 的「编辑」行可展开，显示补丁将要应用的 diff，等待审批时也可查看。"
+  }
+}
