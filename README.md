@@ -39,6 +39,17 @@ is intentionally left untouched.
 
 ## Install
 
+### From GitHub
+
+```sh
+dsh plugin --profile web add github:R-LEI2536/dsh-apply-patch-diff
+```
+
+The built `lib/client.js` is committed to this repository, so the install needs
+no build step on your machine.
+
+### From a local directory
+
 Install the directory as a local bundle (for example via **Plugins** → **Add
 plugin**, or `plugin_manager` `install_bundle` with this directory as the
 target). The `cordis.patch.yml` inserts the plugin row, and the built
